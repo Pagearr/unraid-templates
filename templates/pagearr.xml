@@ -19,9 +19,6 @@ BETA: back up /config before upgrading.</Overview>
   <DonateLink>https://buymeacoffee.com/revdal</DonateLink>
   <Config Name="WebUI port" Target="8585" Default="8585" Mode="tcp" Description="Web interface and API" Type="Port" Display="always" Required="true" Mask="false">8585</Config>
   <Config Name="Config" Target="/config" Default="/mnt/user/appdata/pagearr" Mode="rw" Description="Database, logs, backups and keys" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/pagearr</Config>
-  <Config Name="Books" Target="/books" Default="/mnt/user/media/books" Mode="rw" Description="Ebook library. Add it in Pagearr as a root folder: /books" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/media/books</Config>
-  <Config Name="Audiobooks" Target="/audiobooks" Default="/mnt/user/media/audiobooks" Mode="rw" Description="Audiobook library. Root folder in Pagearr: /audiobooks" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/media/audiobooks</Config>
-  <Config Name="Podcasts" Target="/podcasts" Default="/mnt/user/media/podcasts" Mode="rw" Description="Podcast library. Root folder in Pagearr: /podcasts" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/media/podcasts</Config>
-  <Config Name="Downloads" Target="/data" Default="/mnt/user/data" Mode="rw" Description="Use the same container path as your download client (e.g. /data) so finished downloads can be imported, with hardlinks when on the same share." Type="Path" Display="always" Required="false" Mask="false">/mnt/user/data</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/data/" Mode="rw" Description="Media and downloads. Use the same /data as your download client (like Sonarr/Radarr). In Pagearr add root folders such as /data/media/books." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/data/</Config>
   <Config Name="TZ" Target="TZ" Default="Europe/Oslo" Mode="" Description="Time zone" Type="Variable" Display="advanced" Required="false" Mask="false">Europe/Oslo</Config>
 </Container>
