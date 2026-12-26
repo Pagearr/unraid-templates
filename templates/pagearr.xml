@@ -1,15 +1,15 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Pagearr</Name>
-  <Repository>aceboyden/pagearr:beta</Repository>
+  <Repository>aceboyden/pagearr:latest</Repository>
   <Registry>https://hub.docker.com/r/aceboyden/pagearr</Registry>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
-  <Support>https://github.com/Pagearr/unraid-templates/issues</Support>
-  <Project>https://hub.docker.com/r/aceboyden/pagearr</Project>
+  <Support>https://github.com/Pagearr/Pagearr/issues</Support>
+  <Project>https://github.com/Pagearr/Pagearr</Project>
   <Overview>Pagearr manages books, audiobooks and podcasts the way Sonarr and Radarr manage TV and movies: search metadata, monitor, search indexers (Prowlarr, Newznab, Torznab), send to download clients (qBittorrent, Transmission, Deluge, SABnzbd, NZBGet) and import into your library. Podcasts are followed by RSS.&#xD;
 &#xD;
-BETA: back up /config before upgrading.</Overview>
+Made with help from Claude Code and reviewed by humans. Help from other developers is welcome on GitHub.</Overview>
   <Category>Downloaders: MediaApp:Books MediaApp:Other</Category>
   <WebUI>http://[IP]:[PORT:8585]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Pagearr/unraid-templates/main/templates/pagearr.xml</TemplateURL>

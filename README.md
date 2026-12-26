@@ -1,9 +1,10 @@
 # Pagearr Unraid templates
 
-Unraid Community Applications template for [Pagearr](https://hub.docker.com/r/aceboyden/pagearr),
+Unraid Community Applications template for [Pagearr](https://github.com/Pagearr/Pagearr),
 a self-hosted manager for books, audiobooks and podcasts in the style of Sonarr and Radarr.
 
-Pagearr is in **beta**. Back up `/config` before upgrading.
+Pagearr is made with help from [Claude Code](https://claude.com/claude-code) and reviewed by humans.
+Help from other developers is [very welcome](https://github.com/Pagearr/Pagearr#help-wanted).
 
 Install: in the Unraid terminal run
 
@@ -14,4 +15,8 @@ wget -O /boot/config/plugins/dockerMan/templates-user/my-Pagearr.xml \
 
 then Docker > Add Container > Template: **Pagearr**.
 
-Support: [Buy me a coffee](https://buymeacoffee.com/revdal)
+Questions and bugs: [Pagearr issues](https://github.com/Pagearr/Pagearr/issues)
+
+Support the project: [Buy me a coffee](https://buymeacoffee.com/revdal)
+
+License: [GPL-3.0-or-later](LICENSE)
