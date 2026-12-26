@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Hi, I'm Andreas. I run Unraid at home and make Pagearr, a manager for books, audiobooks and podcasts. It is made with help from Claude Code and reviewed by humans. Feedback and help from other developers are welcome on GitHub.</Profile>
+  <Icon>https://raw.githubusercontent.com/Pagearr/unraid-templates/main/icons/pagearr.png</Icon>
+  <WebPage>https://github.com/Pagearr/Pagearr</WebPage>
+  <DonateLink>https://buymeacoffee.com/revdal</DonateLink>
+  <DonateText>Buy me a coffee</DonateText>
+</CommunityApplications>
