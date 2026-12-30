@@ -7,14 +7,26 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/Pagearr/Pagearr/issues</Support>
   <Project>https://github.com/Pagearr/Pagearr</Project>
-  <Overview>Pagearr manages books, audiobooks and podcasts the way Sonarr and Radarr manage TV and movies: search metadata, monitor, search indexers (Prowlarr, Newznab, Torznab), send to download clients (qBittorrent, Transmission, Deluge, SABnzbd, NZBGet) and import into your library. Podcasts are followed by RSS.&#xD;
+  <Overview>Pagearr manages ebooks, audiobooks and podcasts in one app, the way Sonarr and Radarr manage TV and movies.&#xD;
+&#xD;
+- Follow an author, a series or a podcast, and new releases are added on their own&#xD;
+- Quality profiles with upgrades, custom formats, delay profiles, tags, renaming and a recycle bin&#xD;
+- Prowlarr, Newznab, Torznab and torrent RSS&#xD;
+- qBittorrent, Transmission, Deluge, rTorrent, aria2, SABnzbd and NZBGet&#xD;
+- Tells Audiobookshelf, Kavita, Jellyfin, Emby or Plex to scan after an import&#xD;
+- Sign-in with forms or OIDC, SQLite or PostgreSQL&#xD;
 &#xD;
 Made with help from Claude Code and reviewed by humans. Help from other developers is welcome on GitHub.</Overview>
-  <Category>Downloaders: MediaApp:Books MediaApp:Other</Category>
+  <Category>Downloaders: MediaApp:Books MediaApp:Other MediaServer:Books</Category>
   <WebUI>http://[IP]:[PORT:8585]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Pagearr/unraid-templates/main/templates/pagearr.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/Pagearr/unraid-templates/main/icons/pagearr.png</Icon>
   <ExtraParams>--user 99:100 --stop-timeout 30</ExtraParams>
+  <ReadMe>https://raw.githubusercontent.com/Pagearr/Pagearr/main/README.md</ReadMe>
+  <Screenshot>https://raw.githubusercontent.com/Pagearr/Pagearr/main/docs/screenshots/library.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Pagearr/Pagearr/main/docs/screenshots/book.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Pagearr/Pagearr/main/docs/screenshots/light.png</Screenshot>
+  <ExtraSearchTerms>readarr arr ebook ebooks epub audiobook audiobooks podcast podcasts books audiobookshelf calibre kavita</ExtraSearchTerms>
   <DonateText>Buy me a coffee</DonateText>
   <DonateLink>https://buymeacoffee.com/revdal</DonateLink>
   <Config Name="WebUI port" Target="8585" Default="8585" Mode="tcp" Description="Web interface and API" Type="Port" Display="always" Required="true" Mask="false">8585</Config>
