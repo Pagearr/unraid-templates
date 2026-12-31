@@ -15,7 +15,9 @@ wget -O /boot/config/plugins/dockerMan/templates-user/my-Pagearr.xml \
 
 then Docker > Add Container > Template: **Pagearr**.
 
-Questions and bugs: [Pagearr issues](https://github.com/Pagearr/Pagearr/issues)
+Questions: [support thread on the Unraid forum](https://forums.unraid.net/topic/201786-support-pagearr-books-audiobooks-and-podcasts/)
+
+Bugs: [Pagearr issues](https://github.com/Pagearr/Pagearr/issues)
 
 Support the project: [Buy me a coffee](https://buymeacoffee.com/revdal)
 

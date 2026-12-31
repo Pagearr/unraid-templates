@@ -5,7 +5,7 @@
   <Registry>https://hub.docker.com/r/aceboyden/pagearr</Registry>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
-  <Support>https://github.com/Pagearr/Pagearr/issues</Support>
+  <Support>https://forums.unraid.net/topic/201786-support-pagearr-books-audiobooks-and-podcasts/</Support>
   <Project>https://github.com/Pagearr/Pagearr</Project>
   <Overview>Pagearr manages ebooks, audiobooks and podcasts in one app, the way Sonarr and Radarr manage TV and movies.&#xD;
 &#xD;
